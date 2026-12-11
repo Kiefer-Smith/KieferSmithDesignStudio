@@ -7,6 +7,40 @@
   <title>Fractured Illusions | Kiefer Smith</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="project.css">
+  <style>
+    .resource-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .resource-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border: 1px solid rgba(139, 226, 139, .55);
+      border-radius: 7px;
+      color: #dce8dd;
+      background: #171d19;
+      text-decoration: none;
+      font-size: .9rem;
+      font-weight: 600;
+      transition: background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+    .resource-button:hover {
+      background: #1c251f;
+      border-color: #8be28b;
+      transform: translateY(-2px);
+    }
+    .resource-button.primary {
+      color: #101710;
+      background: #8be28b;
+    }
+    .resource-button.primary:hover {
+      background: #a4f0a4;
+    }
+  </style>
 </head>
 <body>
   <div class="page-wrapper">
@@ -97,6 +131,17 @@
     </section>
 
     <section class="case-section">
+      <h2><strong>Project Resources</strong></h2>
+      <div class="case-card">
+        <p>Explore the supporting design document or visit the game's itch.io page for more information about Fractured Illusions.</p>
+        <div class="resource-links">
+          <a class="resource-button primary" href="Files/Individual Project Design Document-Kiefer.pdf" target="_blank" rel="noopener noreferrer">View Design Document ↗</a>
+          <a class="resource-button" href="https://pintglassgames.itch.io/fractured-illusions" target="_blank" rel="noopener noreferrer">Visit Fractured Illusions on itch.io ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section">
       <h2><strong>Final Outcome</strong></h2>
       <div class="case-card">
         <p><strong>Fractured Illusions</strong> was completed as my final-year undergraduate project. Developing it independently gave me experience taking ownership of a game project across design, level creation, gameplay implementation and environment presentation.</p>
@@ -116,3 +161,4 @@
   </main>
 </body>
 </html>
+
