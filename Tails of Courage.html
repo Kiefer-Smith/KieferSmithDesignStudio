@@ -1,246 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tails of Courage | Kiefer Smith</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="project.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tails of Courage is a completed solo-developed 2D pixel-art platformer built in Unity and C# for Android and Windows PC.">
+  <title>Tails of Courage | Kiefer Smith</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css">
 </head>
-
 <body>
+  <div class="page-wrapper">
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <h1>Kiefer Smith</h1>
+          <small>Game Designer & Developer</small>
+        </div>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/kiefer-smith-designer/" target="_blank" rel="noopener noreferrer"><img src="Images/linkedin.png" alt="LinkedIn"></a>
+          <a href="Files/Kiefer Smith Game Design CV.pdf" target="_blank" rel="noopener noreferrer"><img src="Images/resume.png" alt="Download CV"></a>
+        </div>
+      </div>
+    </header>
+  </div>
 
-<div class="page-wrapper">
-<header class="header">
-<div class="header-inner">
+  <section class="project-hero">
+    <video autoplay muted loop playsinline controls>
+      <source src="Media/Tails of Courage1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
 
-<div class="logo">
-<h1>Kiefer Smith</h1>
-<small>Junior Game Designer</small>
-</div>
+  <main class="project-wrapper">
+    <div class="case-header">
+      <h1>Tails of Courage</h1>
+      <p class="project-role"><strong>Role:</strong> Solo Developer — Game Design, Level Design & Unity Development</p>
+      <div class="project-tags">
+        <span class="skill">Unity</span><span class="skill">C#</span><span class="skill">Windows PC</span>
+        <span class="skill">Android</span><span class="skill">Solo Development</span><span class="skill">2D Platformer</span>
+      </div>
+    </div>
 
-<div class="links">
-<a href="https://www.linkedin.com/in/kiefer-smith-designer/" target="_blank">
-<img src="Images/linkedin.png" alt="LinkedIn">
-</a>
+    <section class="case-section">
+      <h2><strong>Project Overview</strong></h2>
+      <div class="case-card">
+        <p><strong>Tails of Courage</strong> is a completed 2D pixel-art platformer developed independently in Unity. Players control a squirrel travelling through a woodland environment to rescue its family from a hungry fox.</p>
+        <p>The game combines traditional side-scrolling platforming with exploration, collectible hunting, environmental challenges and combat. Its controls and progression were designed to be approachable for casual players while offering additional challenges for players aiming to complete levels and earn all available stars.</p>
+        <p>I developed the project from concept through implementation, building the gameplay systems, levels, user interface and platform-specific controls. The completed game was built for <strong>Android and Windows PC</strong>.</p>
+      </div>
+    </section>
 
-<a href="Files/Kiefer Smith Game Design CV.pdf" target="_blank">
-<img src="Images/resume.png" alt="Resume">
-</a>
-</div>
+    <section class="case-section">
+      <h2><strong>My Responsibilities</strong></h2>
+      <div class="case-grid">
+        <div class="case-card"><h3><strong>Game & Level Design</strong></h3><ul class="case-info">
+          <li>Designed the core gameplay loop and level progression</li><li>Built platforming challenges using Unity Tilemaps</li>
+          <li>Placed collectibles, hazards, enemies and health items</li><li>Introduced mechanics and challenges across the levels</li>
+          <li>Designed the final one-button running gauntlet</li></ul></div>
+        <div class="case-card"><h3><strong>Gameplay Programming</strong></h3><ul class="case-info">
+          <li>Programmed player movement, jumping and climbing</li><li>Implemented health, damage and recovery systems</li>
+          <li>Created collectible and projectile mechanics</li><li>Developed enemy behaviours and the fox chase</li>
+          <li>Implemented scene loading and progression systems</li></ul></div>
+        <div class="case-card"><h3><strong>UI & Player Experience</strong></h3><ul class="case-info">
+          <li>Designed menus, HUD elements and mobile controls</li><li>Created loading, pause, victory and game-over screens</li>
+          <li>Implemented tutorial prompts and level feedback</li><li>Adapted interface layouts for different screen sizes</li></ul></div>
+        <div class="case-card"><h3><strong>Audio & Presentation</strong></h3><ul class="case-info">
+          <li>Integrated background music and environmental ambience</li><li>Added sound effects for player actions and interactions</li>
+          <li>Used pixel-art environments and visual effects to support the setting</li><li>Refined feedback for collectibles, damage and progression</li></ul></div>
+        <div class="case-card"><h3><strong>Testing & Iteration</strong></h3><ul class="case-info">
+          <li>Tested gameplay on Android devices and Windows PC</li><li>Investigated movement, collision and UI input issues</li>
+          <li>Reproduced bugs and adjusted scripts or scene setup</li><li>Retested changes and refined controls, difficulty and pacing</li></ul></div>
+      </div>
+    </section>
 
-</div>
-</header>
-</div>
+    <section class="case-section">
+      <h2><strong>Designing Challenge & Progression</strong></h2>
+      <div class="case-card">
+        <p>A key design goal was to keep the game accessible without making progression feel repetitive. Levels introduce different combinations of platforming, exploration, collectibles, enemies and environmental obstacles. Collectibles give players optional goals, while health items and combat provide additional decisions during play.</p>
+        <p>The later one-button gauntlet levels change the rhythm of play. Instead of relying on the full movement set, players focus on timing their jumps and maintaining momentum. The final level adds a pursuing fox, creating pressure while the player aims to finish within the target time and earn all three stars.</p>
+      </div>
+    </section>
 
-<section class="project-hero">
-<video autoplay muted loop playsinline controls>
-<source src="Media/Tails of Courage1.mp4" type="video/mp4">
-</video>
-</section>
+    <section class="case-section">
+      <h2><strong>Problem Solving: Tilemap Collision</strong></h2>
+      <p>During playtesting, the player could become caught on parts of the tilemap and continue running without moving correctly. The character also appeared to sit too low against a branch platform.</p>
+      <p>I investigated the collision setup, adjusted the player's collider and refined the tilemap collision. This resolved the sticking behaviour and improved how the character moved and sat on the platform.</p>
+      <div class="iteration-comparison">
+        <div class="comparison-card"><h3>Before</h3><img src="Media/Collision Issue-Before.gif" alt="Player becoming caught on a tilemap platform before the collision fix"><ul class="case-info">
+          <li>Player could get caught while running</li><li>Character appeared too low on the branch</li><li>Platform edges interrupted movement</li></ul></div>
+        <div class="comparison-card"><h3>After</h3><img src="Media/Collision Issue-After.gif" alt="Player moving correctly on the platform after the collision fix"><ul class="case-info">
+          <li>Player moved smoothly across the platform</li><li>Character position on the branch was improved</li><li>Movement was more consistent around platform edges</li></ul></div>
+      </div>
+    </section>
 
-<section class="project-wrapper">
+    <section class="case-section">
+      <h2><strong>Testing & Debugging</strong></h2>
+      <div class="case-card">
+        <p>Testing involved checking the game on both Android devices and Windows PC, with particular attention to player movement, touch controls, interface interaction and level progression.</p>
+        <p>One issue involved the mobile control buttons appearing on screen but not responding. By investigating the scene and its UI elements, I identified that a rescue popup was obstructing input. Removing the obstruction restored the controls. This reinforced the importance of checking UI layering and input blocking when debugging interface problems.</p>
+        <p>I also tested movement and collision changes after adjusting the player's collider and tilemap setup, checking that the fix improved movement without introducing further problems.</p>
+      </div>
+    </section>
 
-<div class="case-header">
+    <section class="case-section">
+      <h2><strong>Final Outcome</strong></h2>
+      <div class="case-card">
+        <p><strong>Tails of Courage</strong> is a completed solo game project, with playable builds for Android and Windows PC. It brought together game and level design, C# programming, UI implementation, platform adaptation and iterative testing in one end-to-end development project.</p>
+        <p>The project gave me practical experience managing a game independently, solving technical problems and refining player-facing systems across more than one platform.</p>
+      </div>
+    </section>
 
-<h1>Tails of Courage</h1>
+    <section class="case-section">
+      <h2><strong>What I Learned</strong></h2>
+      <div class="case-card">
+        <p>Developing Tails of Courage strengthened my understanding of how design and implementation influence each other. Decisions about level layout, movement, collision, interface feedback and difficulty all affected how the game felt to play.</p>
+        <p>Working across Android and Windows also highlighted the importance of testing on the target platform. A feature that appears correct in the editor still needs to be checked in a build, especially when touch input, screen layouts and UI interaction are involved.</p>
+        <p>Completing a solo project improved my ability to plan work, investigate problems, iterate on feedback and take responsibility for the full player experience.</p>
+      </div>
+    </section>
 
-<p class="project-role"><strong>Role:</strong> Game Designer & Unity Developer</p>
-
-<div class="project-tags">
-<span class="skill">Unity</span>
-<span class="skill">C#</span>
-<span class="skill">Android</span>
-<span class="skill">Solo Developer</span>
-<span class="skill">2D Platformer</span>
-</div>
-
-</div>
-
-<section class="case-section">
-
-<h2><strong>Project Overview</strong></h2>
-
-<div class="case-card">
-
-<p><strong>Tails of Courage</strong> is my ongoing MSc capstone project developed in Unity. The project was created to strengthen my game design, gameplay programming, and mobile development skills by designing and building a complete game from concept to implementation. The long-term goal is to create a polished mobile title that can later be adapted for consoles.</p>
-
-<p>The game combines the nostalgic feel of classic pixel-art platformers with modern mechanics and responsive controls. It is designed to be child-friendly, easy to learn, and enjoyable for both casual players and those looking to master every level.</p>
-
-<p>Players explore handcrafted woodland environments, collect acorns, discover hidden collectibles, solve environmental puzzles, gather ammunition, battle enemies, climb through vertical areas, and recover health while progressing through increasingly challenging levels. Later stages introduce a <strong>One Button Gauntlet</strong> mode where precise jump timing becomes the primary gameplay mechanic.</p>
-
-</div>
-
-</section>
-
-<section class="case-section">
-
-<h2><strong>Roles & Responsibilities</strong></h2>
-
-<div class="case-grid">
-
-<div class="case-card">
-<h3><strong>Game Design</strong></h3>
-<ul class="case-info">
-<li>Designed the core gameplay loop</li>
-<li>Designed level progression and pacing</li>
-<li>Balanced gameplay difficulty</li>
-<li>Designed collectible placement</li>
-<li>Created tutorial flow</li>
-</ul>
-</div>
-
-<div class="case-card">
-<h3><strong>Gameplay Programming</strong></h3>
-<ul class="case-info">
-<li>Developed player movement and jumping</li>
-<li>Implemented health and damage systems</li>
-<li>Created collectible mechanics</li>
-<li>Implemented shooting mechanics</li>
-<li>Built scene loading systems</li>
-</ul>
-</div>
-
-<div class="case-card">
-<h3><strong>Mobile Development</strong></h3>
-<ul class="case-info">
-<li>Designed Android touch controls</li>
-<li>Optimised gameplay for mobile devices</li>
-<li>Adapted UI for multiple screen sizes</li>
-</ul>
-</div>
-
-<div class="case-card">
-<h3><strong>UI & UX</strong></h3>
-<ul class="case-info">
-<li>Designed menus and HUD</li>
-<li>Created loading and pause screens</li>
-<li>Implemented tutorial prompts</li>
-<li>Designed game over and victory screens</li>
-</ul>
-</div>
-
-<div class="case-card">
-<h3><strong>Level Design</strong></h3>
-<ul class="case-info">
-<li>Created levels using Unity Tilemaps</li>
-<li>Designed platforming challenges</li>
-<li>Placed hazards and collectibles</li>
-<li>Developed environmental storytelling</li>
-</ul>
-</div>
-
-<div class="case-card">
-<h3><strong>Audio & Polish</strong></h3>
-<ul class="case-info">
-<li>Integrated music and ambience</li>
-<li>Implemented sound effects</li>
-<li>Playtested and balanced gameplay</li>
-<li>Fixed bugs and refined mechanics</li>
-</ul>
-</div>
-
-</div>
-
-</section>
-
-<section class="case-section">
-<h2><strong>Design Challenge</strong></h2>
-<p>The biggest challenge has been creating a complete mobile game that feels accessible while still offering depth through exploration, puzzles, combat and replayability. The project continues to evolve through regular testing and iteration.</p>
-</section>
-
-<section class="case-section">
-<h2><strong>Design Approach</strong></h2>
-<p>Each level is designed around readable player flow, clear visual landmarks and varied gameplay mechanics. New mechanics are introduced gradually to keep progression engaging while maintaining accessibility.</p>
-</section>
-
-<section class="case-section">
-<h2><strong>Iteration Process</strong></h2>
-<p>Frequent playtesting is used to refine movement, enemy placement, collectibles, controls and overall pacing. Feedback drives each iteration, ensuring the game becomes more polished with every build.</p>
-</section>
-
-  <section class="case-section">
-
-<h2><strong>Movement Iteration – Fixing Tilemap Collision</strong></h2>
-
-<p>
-During playtesting the player would get caught in the tilemap and run in place while stuck, as well as looking like they are too low on branch rather than on top.
-</p>
-
-<p>
-After investigating the issue, I adjusted the player's collider and refined the tilemap collision setup, this resulted in the player no longer getting stuck in place with smoother movement and the player is now on top of the branch.
-</p>
-
-<div class="iteration-comparison">
-
-<div class="comparison-card">
-
-<h3>Before</h3>
-
-<img src="Media/Collision Issue-Before.gif" alt="Player getting stuck in tilemap">
-
-<ul class="case-info">
-<li>Player gets caught in place while running</li>
-<li>Player looks like they are too low on branch</li>
-<li>Movement appears visually inconsistent</li>
-<li>Platform edges occasionally catch the player</li>
-</ul>
-
-</div>
-
-<div class="comparison-card">
-
-<h3>After</h3>
-
-<img src="Media/Collision Issue-After.gif" alt="Tilemap collision fixed">
-
-<ul class="case-info">
-<li>Player no longer gets stuck after running or jumping.</li>
-<li>Player is now on top of branch</li>
-<li>Smoother movement across platforms</li>
-<li>More polished visual presentation</li>
-</ul>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="case-section">
-<h2><strong>Current Status</strong></h2>
-<p><strong>Tails of Courage</strong> is still in active development as part of my MSc in Creative Digital Media. Upcoming work includes additional levels, new gameplay mechanics, further optimisation, and continued user testing before release.</p>
-</section>
-
-<section class="case-section">
-
-<h2><strong>What I Learned</strong></h2>
-
-<div class="case-card">
-
-<p>
-Developing <strong>Tails of Courage</strong> has strengthened my understanding of the complete game development process, from initial concept and level design through gameplay programming, UI implementation, testing, and iteration. As the project has evolved, I have become more confident designing mechanics that are both accessible and engaging while maintaining a clear sense of progression.
-</p>
-
-<p>
-One of the biggest lessons has been the importance of continuous playtesting. Regular feedback helped identify issues with player movement, level pacing, collectible placement, and mobile controls, allowing me to refine the experience through multiple iterations. I also gained valuable experience optimising gameplay for Android devices and designing interfaces that work across different screen sizes.
-</p>
-
-<p>
-Working on a long-term solo project has improved my project planning, problem-solving, and time management skills. It reinforced how gameplay design, technical implementation, visual presentation, and user experience all work together to create a polished and enjoyable player experience.
-</p>
-
-</div>
-
-</section>
-
-<div class="back-container">
-<a href="index.html" class="back-link">← Back to Portfolio</a>
-</div>
-
-</section>
-
+    <div class="back-container"><a href="index.html" class="back-link">← Back to Portfolio</a></div>
+  </main>
 </body>
 </html>
